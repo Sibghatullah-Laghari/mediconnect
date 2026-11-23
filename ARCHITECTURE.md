@@ -1,4 +1,4 @@
-# Architecture Overview – MediConnect
+# Architecture Overview – MediConnect:-
 
 **Version:** 1.0.1
 **Last Updated:** 2026-06-29
