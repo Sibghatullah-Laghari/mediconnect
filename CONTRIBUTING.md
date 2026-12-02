@@ -5,7 +5,7 @@ Thank you for your interest in contributing.
 ## How To Contribute
 
 1. Fork the repository.
-2. Create a feature branch:
+2. Create a feature branch
 
 ```bash
 git checkout -b feature/short-description
