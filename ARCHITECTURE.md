@@ -15,7 +15,7 @@ MediConnect is built as a **Modular Monolith**, where the application is deploye
 
 * **Performance-Oriented** – Database access is optimized using `JOIN FETCH` queries to eliminate N+1 problems. Asynchronous processing is used for email delivery, and the authentication pipeline is streamlined to reduce overhead.
 * **Reliability** – Scheduled background services automatically clean up expired sessions and other temporary data to keep the system healthy.
-* **Stateless Authentication** – JWT-based authentication removes server-side session dependencies, making the application easier to scale horizontally.
+* **Stateless Authentication** – JWT-based authentication removes server-side session dependencies, making the application easier to scale horizontally..
 
 ---
 
