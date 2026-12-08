@@ -6,7 +6,7 @@ This guide explains the recommended process for deploying MediConnect to a produ
 
 # 🚀 Production Deployment
 
-## Build the Application Images
+## Build the Application Images.
 
 Build the production Docker images before deploying the application.
 
