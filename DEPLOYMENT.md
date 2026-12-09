@@ -1,6 +1,6 @@
 # Deployment Guide – MediConnect
 
-This guide explains the recommended process for deploying MediConnect to a production environment using Docker containers.
+This guide explains the recommended process for deploying MediConnect to a production environment using Docker containers..
 
 ---
 
