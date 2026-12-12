@@ -8,7 +8,7 @@ Thank you for your interest in contributing to MediConnect. Every contributionâ€
 
 To begin contributing
 
-1. **Fork the repository** to your own GitHub account..
+1. **Fork the repository** to your own GitHub account...
 2. **Clone your fork** to your local machine..
 
 ```bash id="n9p5ih"
