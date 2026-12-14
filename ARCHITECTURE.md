@@ -3,7 +3,7 @@
 **Version:** 1.0.1
 **Last Updated:** 2026-06-29
 
-This document provides an overview of MediConnect's architecture, highlighting its overall structure, design principles, and the core technologies that support the platform.
+This document provides an overview of MediConnect's architecture, highlighting its overall structure, design principles, and the core technologies that support the platform..
 
 ---
 
