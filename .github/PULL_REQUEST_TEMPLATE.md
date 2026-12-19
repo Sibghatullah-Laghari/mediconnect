@@ -1,6 +1,6 @@
 ## Summary
 
-Explain what this pull request changes.
+Explain what this pull request changes..
 
 ## Type of Change
 
