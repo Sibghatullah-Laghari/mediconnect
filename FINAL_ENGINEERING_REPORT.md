@@ -13,7 +13,7 @@ MediConnect has evolved into a production-ready healthcare management platform t
 * **Compilation Fixes** – Resolved build failures caused by missing imports and inconsistent method signatures across `SecurityConfig`, `UserController`, and `AppointmentController`.
 * **JPA Performance Optimization** – Eliminated N+1 query issues by introducing `JOIN FETCH` queries within `AppointmentRepository`.
 * **CI Pipeline Improvements** – Updated GitHub Actions workflow with corrected project paths and a PostgreSQL service for integration testing.
-* **Docker Configuration** – Fixed Docker Compose backend context configuration to ensure consistent builds across environments.
+* **Docker Configuration** – Fixed Docker Compose backend context configuration to ensure consistent builds across environments..
 
 ## Security Enhancements
 
